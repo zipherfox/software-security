@@ -13,7 +13,7 @@ Take a small web/API application (provided starter, or your own with instructor 
 3. **Remediated code** — the fixes, in a branch with clear commits referencing each finding.
 4. **Supply-chain hardening** — generate an **SBOM** (CycloneDX) and **sign the release artifact** with Cosign.
 5. **Security CI pipeline** — a GitHub Actions workflow running SAST + SCA + secret scanning that fails on high-severity findings.
-6. **Demo** — attack → root cause → fix: a **short live walkthrough** at the **Week 16** capstone studio (WIP, ungraded); the **final demo** is a **recorded video walkthrough**, shared as an **unlisted YouTube or Google Drive link in the report** (viewable by anyone with the link) and due **with the report**; it is graded asynchronously on this rubric. There is **no per-team live slot**: the instructor may call any team for a short live Q&A on its own work (e.g. *"why this fix and not X?"*) — a viva spot-check that the team genuinely did the work, same spirit as the AIR-Sec viva spot-checks used elsewhere in the course.
+6. **Demo** — attack → root cause → fix: a **short live walkthrough** at the **Week 16** capstone studio (WIP, ungraded); the **final demo** is a **recorded video walkthrough of at most 5 minutes**, shared as an **unlisted YouTube or Google Drive link in the report** (viewable by anyone with the link) and due **with the report**; it is graded asynchronously on this rubric. There is **no per-team live slot**: the instructor may call any team for a short live Q&A on its own work (e.g. *"why this fix and not X?"*) — a viva spot-check that the team genuinely did the work, same spirit as the AIR-Sec viva spot-checks used elsewhere in the course.
 
 ## Suggested timeline
 
@@ -45,10 +45,14 @@ There are two graded team assessments: this project (15%) and the
 [Week 19 final team practical](../labs/week19-final-ctf-capstone/README.md) (15%), which you
 sit in the same team. In the Week 19 exam, every member must be able to explain any station if
 the instructor asks. For the project, each member's mark is adjusted for actual contribution:
-- At submission, **each member privately rates every teammate** (including themselves) on a
-  simple scale — e.g. *Full / Most / Some / Little* — with a one-line justification.
-- The team mark is **scaled per member** by the averaged rating (typically ×0.8–1.1; an
-  unjustified low score is discussed before it's applied).
+- By **Sunday 28 February 2027, 23:59**, **each member privately rates every teammate** (including
+  themselves) in the teammate form: *Full / Most / Some / Little*, with a short reason. The form
+  link is in the Classroom Project post.
+- The team mark is **scaled per member** by the average of the teammates' ratings: Full 1.0,
+  Most 0.9, Some 0.85, Little 0.8. Your own rating is only a check. A member who clearly did much
+  more than a fair share can get 1.1. If the evidence does not match a rating, the instructor sets
+  the level from the evidence. The instructor talks privately with a member before that member's
+  mark goes down.
 - Per-student lab flags + each member's own commit history (see Academic Integrity) corroborate
   who did what. A "single paste-everything" contribution is a red flag.
 

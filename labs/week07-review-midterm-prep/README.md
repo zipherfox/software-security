@@ -1,15 +1,15 @@
 # Week 7 — Reflection and review
 
-**Software Security 2 (02005094) · Tuesday 15 December 2026, 09:05–11:50 · reviews Weeks 1–6 · 150 minutes.** No new topics this week, and nothing to submit.
+**Software Security 2 (02005094) · Tuesday 22 December 2026, 09:05–11:50 · reviews Weeks 1–6 · 150 minutes.** No new topics this week, and nothing to submit.
 
 | Minutes | Activity |
 |---|---|
-| 0–30 | Cumulative review quiz on `learn.zcr.ai/quiz` (code given in class). Practice: [Quiz 1 practice questions](../../quizzes/quiz1.md) |
-| 30–50 | Selected Security Jeopardy clues; explain the reasoning |
-| 50–120 | Two practice checkpoints (redo the Week 4 and Week 6 patches), 35 minutes each |
-| 120–145 | Compare controls, correct misunderstandings, plan revision |
-| 145–150 | Save evidence and a personal revision list |
+| 0–10 | Paper handed out; the rules are the same as on exam day |
+| 10–100 | **Practice midterm, 90 minutes, on paper, closed book** (5 items × 20 points, the same format as the real exam) |
+| 100–125 | Check your own paper against the answer outline |
+| 125–145 | Go through the items most people missed; write your personal revision list |
+| 145–150 | Hand in your paper and finish |
 
-The review quiz counts in the quiz category; there is no extra worksheet or exam mark this week. The real review quiz uses different questions from the practice page. The lowest one regular weekly quiz is dropped. The practice checkpoints and the game are practice only: leaderboard, first-blood and House points are just for fun.
+There is no quiz, no worksheet and no mark this week. The practice midterm is practice only: it is not marked for the course, and the real exam uses different items. Bring a pen (blue or black) and your student ID card; no computer, phone, notes or AI, exactly as on exam day.
 
-Today's 70-minute practice: [mock-ctf.md](mock-ctf.md). **Both midterms are closed-book paper exams:** Week 8 (written) on Tuesday 22 December and Week 9 (practical) on Tuesday 29 December, each 09:05–11:50. Bring your student ID card and a pen; no computer, phone, notes or AI. In Week 9 you get printed code and test output and you write your analysis, your fix as code and your test results by hand; there is no flag. Practise writing the Week 4 and Week 6 fixes on paper as well.
+Optional practice at home before the exam: the two lab checkpoints in [mock-ctf.md](mock-ctf.md) (Week 4 and Week 6 patches). **Midterm Exam (written only, closed-book paper): Tuesday 5 January 2027, 14:00–15:30.** There is no separate individual practical sitting — it is cancelled, and its weight is now part of this one written exam (20% of the course). Bring your student ID card and a pen; no computer, phone, notes or AI. Practise writing the Week 4 and Week 6 fixes on paper as well.

@@ -1,4 +1,4 @@
-// KOSEN Week 3–6 and 10–15 PowerPoint export from the Markdown used by /learn.
+// KOSEN Week 3–7 and 10–17 PowerPoint export from the Markdown used by /learn.
 // Visual system follows KOSEN69-PBL/slides/pbl4/week03-sprint1/PBL4_W03_Sprint1.pptx:
 // 16:9 light canvas, blue kicker, large navy title, KOSEN-KMITL logo,
 // white evidence cards, orange emphasis and a quiet footer.
@@ -64,7 +64,7 @@ function addChrome(pptx, slide, week, title, page, label = '') {
     x: 0.78, y: 0.36, w: 9.6, h: 0.32, margin: 0,
     fontFace: FONT, fontSize: 13, bold: true, color: BLUE, charSpacing: 1,
   });
-  slide.addImage({ path: LOGO, x: 10.96, y: 0.35, w: 1.78, h: 0.84 });
+  slide.addImage({ path: LOGO, x: 10.96, y: 0.35, w: 1.78, h: 0.84, altText: 'KOSEN-KMITL logo' });
   slide.addText(title, {
     x: X, y: 0.87, w: 11.7, h: 0.76, margin: 0,
     fontFace: FONT, fontSize: title.length > 52 ? 29 : 34,
@@ -99,8 +99,12 @@ function drawText(pptx, slide, kind, text, y) {
 }
 
 function drawBullets(pptx, slide, bullets, y) {
-  const heights = bullets.map(b => Math.max(0.46, 0.34 * wrap(b.text, b.lvl ? 95 : 104) + 0.12));
-  const h = Math.min(4.72, heights.reduce((a, b) => a + b, 0) + 0.24);
+  const natural = bullets.map(b => Math.max(0.46, 0.34 * wrap(b.text, b.lvl ? 95 : 104) + 0.12));
+  const total = natural.reduce((a, b) => a + b, 0);
+  // A list taller than one card gets smaller rows and text, so it stays inside the card.
+  const scale = Math.min(1, (4.72 - 0.24) / total);
+  const heights = natural.map(n => n * scale);
+  const h = Math.min(4.72, total + 0.24);
   rect(pptx, slide, X, y, CW, h);
   let by = y + 0.17;
   for (let i = 0; i < bullets.length; i++) {
@@ -113,7 +117,7 @@ function drawBullets(pptx, slide, bullets, y) {
     slide.addText(b.text, {
       x: X + (b.lvl ? 0.86 : 0.60), y: by,
       w: CW - (b.lvl ? 1.15 : 0.9), h: bh,
-      margin: 0, fontFace: FONT, fontSize: 17, color: NAVY,
+      margin: 0, fontFace: FONT, fontSize: Math.floor(17 * scale * 2) / 2, color: NAVY,
       valign: 'mid', fit: 'shrink',
     });
     by += bh;
@@ -191,7 +195,7 @@ function chunks(items, count) {
 }
 
 async function build(week) {
-  if (!Number.isInteger(week) || ![3, 4, 5, 6, 10, 11, 12, 13, 14, 15].includes(week)) {
+  if (!Number.isInteger(week) || ![3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17].includes(week)) {
     throw new Error('This exporter accepts only validated KOSEN weeks');
   }
   const ww = String(week).padStart(2, '0');
@@ -306,6 +310,6 @@ async function build(week) {
 (async () => {
   const weeks = process.env.WEEKS
     ? process.env.WEEKS.split(',').map(value => Number(value.trim()))
-    : [10, 11, 12, 13, 14, 15];
+    : [10, 11, 12, 13, 14, 15, 16, 17];
   for (const week of weeks) await build(week);
 })().catch(err => { console.error(err); process.exitCode = 1; });

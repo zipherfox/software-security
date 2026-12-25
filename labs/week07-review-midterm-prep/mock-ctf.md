@@ -1,6 +1,6 @@
-# Week 7 — Two practice checkpoints
+# Week 7 — Two practice checkpoints (optional, at home)
 
-**02005094 · practice only · 70 minutes of the 150-minute review class (Tuesday 15 December, 09:05–11:50).** You redo the Week 4 and Week 6 patch tasks from a fresh, untouched copy. Nothing is submitted and nothing is marked. Your own Week 4 and Week 6 work stays exactly as it is.
+**02005094 · practice only · optional self-study before the Midterm Exam. Not part of the Tuesday 22 December class, which is a written practice midterm.** You redo the Week 4 and Week 6 patch tasks from a fresh, untouched copy. Nothing is submitted and nothing is marked. Your own Week 4 and Week 6 work stays exactly as it is.
 
 ## Before you start: make a practice copy
 
@@ -43,8 +43,8 @@ Before your edit you should see `FAILED`; after a correct patch, `OK`. Record ow
 
 If `docker run` says the image is missing, build it in the real lab folder while online: `cd ~/software-security/labs/week04-injection && docker compose build` (or `week06-authn-authz`).
 
-## Debrief, in the 120–145 minute block
+## Debrief questions
 
-Open your Week 3 `migrate.py` and explain why a wrong password leaves an old MD5 record unchanged, and why a correct login can upgrade it to Argon2id. Review one scanner error versus a clean result from Week 2. These are discussion prompts, not extra 35-minute code tasks. The Week 9 practical also has a threat-model/scanner station and a password-migration station, so revise Weeks 2 and 3 as well.
+Open your Week 3 `migrate.py` and explain why a wrong password leaves an old MD5 record unchanged, and why a correct login can upgrade it to Argon2id. Review one scanner error versus a clean result from Week 2. These are discussion prompts, not extra 35-minute code tasks. The midterm exam also covers threat modelling/scanner triage and password migration, so revise Weeks 2 and 3 as well.
 
-For each checkpoint keep: your diff, the exact command and result, the root cause (the trust boundary), the legitimate and attack controls, and one limit. The real Week 9 practical (Tuesday 29 December) is a closed-book paper exam, not a computer exam: you get printed code and results and write your answers by hand. After each checkpoint, try writing the same fix again on paper without the computer. [Review schedule](README.md) · [Practical blueprint](../week09-midterm-practical/ctf.md).
+For each checkpoint keep: your diff, the exact command and result, the root cause (the trust boundary), the legitimate and attack controls, and one limit. The Midterm Exam (Tuesday 5 January 2027, 14:00–15:30) is a single closed-book paper exam, not a computer exam: there is no separate hands-on practical sitting. After each checkpoint, try writing the same fix again on paper without the computer. [Review schedule](README.md).
